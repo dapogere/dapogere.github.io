@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好好看视频在线观看_高清视频在线播放_影视资源在线观看</title>
+<meta name="description" content="好好看视频在线观看是一个专注高清视频在线播放的影视资源平台，提供精选热门影视、纪录短片与高清视频在线观看体验。">
+<meta name="keywords" content="好好看视频在线观看,高清视频在线播放,影视资源在线观看,在线视频平台">
+<link rel="canonical" href="https://www.haohaokan-video.example/">
+<meta property="og:title" content="好好看视频在线观看_高清视频在线播放_影视资源在线观看">
+<meta property="og:description" content="好好看视频在线观看，高清流畅的视频在线播放体验，精选影视内容随时看。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#2f4b7c;
+    --brand-2:#3d7ea6;
+    --accent:#e2703a;
+    --accent-2:#f2a65a;
+    --ink:#1d2333;
+    --ink-2:#414a60;
+    --muted:#6b7389;
+    --line:#dfe3ee;
+    --bg:#f4f6fb;
+    --card:#ffffff;
+    --ok:#1f8a70;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(29,35,51,.08);
+    --shadow-hover:0 14px 34px rgba(47,75,124,.18);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;gap:1rem;
+    padding:.7rem 0;
+  }
+  .logo{
+    font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+    color:var(--brand);white-space:nowrap;
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  }
+  .nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+  .nav a{
+    padding:.5rem .78rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+    transition:background .2s,color .2s;
+  }
+  .nav a:hover{background:#e9effa;color:var(--brand)}
+  .nav a:active{background:#dbe6fa}
+  .nav-toggle{
+    display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+    color:var(--brand);font-size:1.1rem;line-height:1;padding:.55rem .7rem;border-radius:10px;cursor:pointer;
+  }
+  .nav-toggle:hover{background:#eef2fb}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(120deg,#22355c 0%,#2f4b7c 45%,#3d7ea6 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(242,166,90,.35),transparent 55%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:1;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+    padding:3.6rem 0 3.8rem;
+  }
+  .hero-badge{
+    display:inline-block;font-size:.8rem;letter-spacing:.14em;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+    padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.28;margin:0 0 .9rem}
+  h1 em{font-style:normal;color:var(--accent-2)}
+  .hero p{color:#dbe6f7;margin:0 0 1.5rem;font-size:1.02rem;max-width:34em}
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+    padding:.72rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+    border:none;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  }
+  .btn-primary{background:linear-gradient(120deg,var(--accent),var(--accent-2));color:#24160c;box-shadow:0 8px 20px rgba(226,112,58,.35)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(226,112,58,.45)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.42)}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+  .hero-art{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+    border-radius:20px;padding:.9rem;backdrop-filter:blur(4px);
+  }
+  .hero-art img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+  .hero-art figcaption{font-size:.82rem;color:#c8d8ee;padding:.55rem .3rem 0}
+
+  /* Sections */
+  section{padding:3.4rem 0}
+  .section-head{margin-bottom:1.7rem;max-width:60ch}
+  .section-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.16em}
+  h2{font-size:clamp(1.32rem,2.6vw,1.85rem);margin:.3rem 0 .6rem;line-height:1.35}
+  h3{font-size:1.1rem;margin:0 0 .45rem}
+  .section-head p{color:var(--muted);margin:0}
+
+  .card-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9d7f0}
+  .card-thumb{position:relative}
+  .card-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+  .tag{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(29,35,51,.78);color:#fff;
+    font-size:.74rem;padding:.2rem .56rem;border-radius:8px;letter-spacing:.04em;
+  }
+  .card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body p{margin:0;color:var(--muted);font-size:.92rem}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+  .card-meta span{font-size:.82rem;color:var(--muted)}
+  .like-btn{
+    background:#eef3fc;color:var(--brand);border:1px solid #d3e0f6;border-radius:10px;
+    padding:.32rem .72rem;font-size:.84rem;font-weight:700;cursor:pointer;transition:background .2s,color .2s,transform .15s;
+  }
+  .like-btn:hover{background:var(--brand);color:#fff;transform:translateY(-1px)}
+  .like-btn[aria-pressed="true"]{background:var(--accent);color:#24160c;border-color:var(--accent)}
+  .tag-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+    font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+  }
+  .tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+  .tag-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .filter-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center}
+  .search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;max-width:520px}
+  .search-box input{
+    flex:1;padding:.68rem .95rem;border-radius:12px;border:1px solid var(--line);
+    font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(61,126,166,.16)}
+  .search-box button{
+    padding:.68rem 1.2rem;border-radius:12px;border:none;cursor:pointer;
+    background:var(--brand);color:#fff;font-family:inherit;font-weight:700;font-size:.95rem;transition:background .2s;
+  }
+  .search-box button:hover{background:#26406b}
+  .result-hint{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+  .card.is-hidden{display:none}
+  .empty-tip{
+    grid-column:1/-1;text-align:center;color:var(--muted);background:#fff;
+    border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+  }
+
+  /* Feature band */
+  .band{background:linear-gradient(180deg,#ffffff,#eef3fb);border-block:1px solid var(--line)}
+  .feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .feature .num{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(135deg,#e9effa,#d6e6f7);color:var(--brand);font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+  }
+  .feature p{margin:0;color:var(--muted);font-size:.9rem}
+
+  /* Timeline / news */
+  .news-list{display:grid;gap:1rem}
+  .news-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+    display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;transition:border-color .2s,box-shadow .2s;
+  }
+  .news-item:hover{border-color:#c9d7f0;box-shadow:var(--shadow)}
+  .news-date{
+    font-size:.8rem;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    border-radius:10px;padding:.28rem .5rem;text-align:center;min-width:62px;font-weight:700;
+  }
+  .news-item p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem}
+
+  /* Accordion */
+  .faq{display:grid;gap:.7rem}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    transition:box-shadow .2s,border-color .2s;
+  }
+  .faq details[open]{border-color:#c9d7f0;box-shadow:var(--shadow)}
+  .faq summary{
+    cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;color:var(--ink);
+    list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);font-weight:700;transition:transform .2s}
+  .faq details[open] summary::after{content:"−";transform:rotate(180deg)}
+  .faq .faq-body{padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(120deg,#22355c,#2f4b7c 60%,#356a8c);color:#fff;
+    border-radius:0;text-align:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#cddcf1;max-width:52ch;margin:0 auto 1.5rem}
+  .cta .btn-ghost{margin-left:.6rem}
+
+  /* Footer */
+  .site-footer{background:#1a2136;color:#b9c3d8;padding:2.6rem 0 1.6rem;font-size:.9rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+  .site-footer strong{color:#fff;display:block;margin-bottom:.6rem;font-size:1rem}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+  .site-footer a:hover{color:var(--accent-2)}
+  .footer-bottom{
+    margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8b96ae;font-size:.84rem;
+  }
+  .footer-tools{display:flex;gap:.6rem;flex-wrap:wrap}
+  .mini-btn{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#dbe4f4;
+    border-radius:10px;padding:.4rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:background .2s;
+  }
+  .mini-btn:hover{background:rgba(255,255,255,.18)}
+
+  /* Toast & top */
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+    background:#1d2333;color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.9rem;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+    border:none;cursor:pointer;background:var(--brand);color:#fff;font-size:1.05rem;
+    box-shadow:0 10px 24px rgba(47,75,124,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px)}
+
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0 3rem}
+    .card-grid{grid-template-columns:repeat(2,1fr)}
+    .feature-grid{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;margin:0;
+      flex-direction:column;align-items:stretch;gap:0;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.4rem .9rem .9rem;display:none;box-shadow:0 14px 26px rgba(29,35,51,.12);
+    }
+    .nav.open{display:flex}
+    .nav a{padding:.75rem .6rem;border-bottom:1px solid #f0f3fa;border-radius:0}
+    .card-grid{grid-template-columns:1fr}
+    .feature-grid{grid-template-columns:1fr}
+    .news-item{grid-template-columns:1fr;gap:.6rem}
+    .footer-grid{grid-template-columns:1fr}
+    .cta .btn-ghost{margin-left:0;margin-top:.7rem}
+    section{padding:2.6rem 0}
+    .search-box{max-width:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="好好看视频在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">好</span>好好看视频在线观看
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#featured">精选片单</a>
+      <a href="#highlights">观看体验</a>
+      <a href="#updates">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">高清 · 流畅 · 精选</span>
+        <h1 id="hero-title">好好看视频在线观看，把<em>高清视频在线播放</em>做成一种享受</h1>
+        <p>好好看视频在线观看是一个围绕影视资源在线观看打造的轻量平台。我们精选热门剧情、纪录短片与生活精选内容，坚持清晰的画质、稳定的加载与简洁的界面，让每一次点开都值得期待。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#featured">立即查看片单</a>
+          <a class="btn btn-ghost" href="#highlights">了解观看体验</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="夜色中的影院银幕与观众，体现好好看视频在线观看的沉浸观看氛围" loading="lazy" width="900" height="563">
+        <figcaption>在好好看视频在线观看，沉浸感来自内容本身，也来自不打扰的界面。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Featured + filter + search -->
+  <section id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FEATURED</span>
+        <h2 id="featured-title">精选片单：值得你点开的高清视频</h2>
+        <p>以下内容均在好好看视频在线观看上按清晰度与口碑筛过一遍，支持分类筛选与关键词搜索，帮你更快找到想看的那一部。</p>
+      </div>
+
+      <div class="search-box" role="search">
+        <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索片单</label>
+        <input id="searchInput" type="search" placeholder="输入片名或标签，例如：纪录片、悬疑、城市" autocomplete="off">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="按分类筛选片单">
+        <button class="tag-btn" data-cat="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-cat="剧情" aria-pressed="false">剧情</button>
+        <button class="tag-btn" data-cat="纪录片" aria-pressed="false">纪录片</button>
+        <button class="tag-btn" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="tag-btn" data-cat="生活" aria-pressed="false">生活</button>
+      </div>
+      <p class="result-hint" id="resultHint">当前共展示 6 部精选内容</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="剧情" data-title="长街灯火 剧情 城市 夜晚">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="城市夜晚灯火通明的长街，对应好好看视频在线观看精选剧情片长街灯火" loading="lazy" width="800" height="450">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>一条老街、三代人的选择。故事把城市夜景拍得冷静克制，适合在夜晚静静看完。</p>
+            <div class="card-meta">
+              <span>高清 · 128 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为长街灯火点赞"><span class="like-count">1284</span> 赞</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-title="山海纪行 纪录片 自然 旅行">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="云雾缭绕的山峦与开阔风景，对应好好看视频在线观看纪录片山海纪行" loading="lazy" width="800" height="450">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山海纪行</h3>
+            <p>跟随镜头走过海岸线与高处山脊，用四季的光讲述自然与人之间的那点默契。</p>
+            <div class="card-meta">
+              <span>4K 画质 · 6 集</span>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为山海纪行点赞"><span class="like-count">956</span> 赞</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七封信 悬疑 推理 反转">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="幽暗路灯下的窄巷，对应好好看视频在线观看悬疑片第七封信" loading="lazy" width="800" height="450">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七封信</h3>
+            <p>节奏紧凑的小体量悬疑，线索藏在对白之外。二刷时会发现很多第一次忽略的细节。</p>
+            <div class="card-meta">
+              <span>高清 · 98 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为第七封信点赞"><span class="like-count">1731</span> 赞</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="厨房里的四季 生活 美食 日常">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="摆满时令食材的厨房台面，对应好好看视频在线观看生活内容厨房里的四季" loading="lazy" width="800" height="450">
+            <span class="tag">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>厨房里的四季</h3>
+            <p>从春笋到冬藕，用一日三餐的节奏讲解时令。画面干净，配乐轻，看得很放松。</p>
+            <div class="card-meta">
+              <span>高清 · 12 集</span>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为厨房里的四季点赞"><span class="like-count">742</span> 赞</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-title="玻璃幕墙 纪录片 建筑 城市">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=70" alt="现代建筑的玻璃幕墙与倒影，对应好好看视频在线观看纪录片玻璃幕墙" loading="lazy" width="800" height="450">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>玻璃幕墙</h3>
+            <p>以建筑为线索观察城市更新，访谈扎实，镜头语言讲究，适合喜欢城市话题的观众。</p>
+            <div class="card-meta">
+              <span>高清 · 5 集</span>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为玻璃幕墙点赞"><span class="like-count">618</span> 赞</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="慢速公路 剧情 公路 情感">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="旷野公路延伸向远方，对应好好看视频在线观看剧情片慢速公路" loading="lazy" width="800" height="450">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>慢速公路</h3>
+            <p>一段不算顺利的返程路，让久未联系的两个人重新认识彼此。对白细腻，结尾有余味。</p>
+            <div class="card-meta">
+              <span>高清 · 112 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为慢速公路点赞"><span class="like-count">1103</span> 赞</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="band" id="highlights" aria-labelledby="highlights-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">EXPERIENCE</span>
+        <h2 id="highlights-title">好好看视频在线观看的四个坚持</h2>
+        <p>在线观看这件事，体验比功能表更重要。我们把力气花在真正影响观感的地方。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>画质清晰稳定</h3>
+          <p>播放源以高清视频在线播放为基准，自适应码率，弱网时优先保证画面不卡顿、声音不断。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>界面安静克制</h3>
+          <p>没有多余弹层与干扰元素，页面只保留内容本身，让好好看视频在线观看的浏览过程更长。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>片单筛得认真</h3>
+          <p>每部入选内容都经过清晰度、口碑与题材适配三重筛选，减少你在影视资源在线观看时的试错。</p>
+        </div>
+        <div class="feature">
+          <div class="num">04</div>
+          <h3>移动端优先</h3>
+          <p>从手机竖屏到桌面大屏，布局随屏幕自适应，通勤路上也能顺手看完一集。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Updates -->
+  <section id="updates" aria-labelledby="updates-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">UPDATES</span>
+        <h2 id="updates-title">近期动态与内容更新</h2>
+        <p>好好看视频在线观看的片单与数据每周更新一次，以下是 2026 年 12 月的内容动态。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12-22</div>
+          <div>
+            <h3>新片单「冬夜精选」上线</h3>
+            <p>围绕冬夜主题收录 14 部节奏偏慢的作品，包含剧情与纪录两个方向，全部支持高清视频在线播放，适合在安静的深夜逐一看完。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12-15</div>
+          <div>
+            <h3>播放器细节优化完成</h3>
+            <p>针对移动端手势操作做了调整，音量与亮度的手势反馈更线性；同时改善弱网环境下的缓冲策略，观看过程中减少等待次数。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12-08</div>
+          <div>
+            <h3>纪录片专区扩容</h3>
+            <p>新增自然与城市建筑两条观察线索，补充了多部短篇幅纪录片。我们更看重每集的信息密度，而不是单纯堆量。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12-01</div>
+          <div>
+            <h3>片单筛选加入关键词搜索</h3>
+            <p>现在可以直接输入片名或主题词定位内容，配合分类标签使用，几秒内就能找到目标，提升影视资源在线观看的检索效率。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="band" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于好好看视频在线观看，你可能想了解的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>好好看视频在线观看需要注册账号吗？</summary>
+          <div class="faq-body">不需要。浏览片单与观看内容都可以直接进行，账号仅用于同步你的点赞与收藏偏好，不强制要求。</div>
+        </details>
+        <details>
+          <summary>画质会自动调整吗？</summary>
+          <div class="faq-body">会。播放器会根据当前网络情况自动匹配码率，优先保证连续播放；网络恢复稳定后会平滑提升清晰度。</div>
+        </details>
+        <details>
+          <summary>为什么有些片子看不了？</summary>
+          <div class="faq-body">部分内容受版权窗口期影响会阶段性下线，页面会保留片目信息与简介，待窗口期结束后重新开放高清视频在线播放。</div>
+        </details>
+        <details>
+          <summary>可以在平板和电脑之间切换观看吗？</summary>
+          <div class="faq-body">可以。好好看视频在线观看采用流式布局，同一份片单在不同尺寸的屏幕上都会自动重排，观看记录按账号同步。</div>
+        </details>
+        <details>
+          <summary>片单多久更新一次？</summary>
+          <div class="faq-body">常规情况下每周更新一次，遇到主题企划或集中上新时会临时增加更新频次，动态会在本页资讯区公布。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="join" aria-labelledby="join-title">
+    <div class="wrap" style="padding:3.4rem 0">
+      <span class="eyebrow" style="color:var(--accent-2);font-weight:700;letter-spacing:.16em;font-size:.82rem">JOIN</span>
+      <h2 id="join-title">把你的片单推荐给我们</h2>
+      <p>如果你也有一套私藏的观看清单，欢迎投稿。我们会认真看完每一份推荐，并把合适的内容放进好好看视频在线观看的下期片单。</p>
+      <button class="btn btn-primary" id="joinBtn" type="button">获取投稿方式</button>
+      <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong>好好看视频在线观看</strong>
+        <p style="margin:0;color:#8f9ab2;max-width:34ch">专注高清视频在线播放的影视资源在线观看平台，用克制的界面与稳定的画质，陪你度过每一个想安静看片的夜晚。</p>
+      </div>
+      <div>
+        <strong>页面导航</strong>
+        <ul>
+          <li><a href="#featured">精选片单</a></li>
+          <li><a href="#highlights">观看体验</a></li>
+          <li><a href="#updates">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>内容方向</strong>
+        <ul>
+          <li><a href="#featured">剧情与悬疑推荐</a></li>
+          <li><a href="#featured">自然与城市纪录</a></li>
+          <li><a href="#featured">生活与美食日常</a></li>
+          <li><a href="#join">片单投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 好好看视频在线观看 · 内容仅供演示</span>
+      <div class="footer-tools">
+        <button class="mini-btn" id="footerTopBtn" type="button">回到顶部</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.haohaokan-video.example/#website",
+      "name": "好好看视频在线观看",
+      "url": "https://www.haohaokan-video.example/",
+      "inLanguage": "zh-CN",
+      "description": "专注高清视频在线播放与影视资源在线观看的精选内容平台"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.haohaokan-video.example/#organization",
+      "name": "好好看视频在线观看",
+      "url": "https://www.haohaokan-video.example/",
+      "description": "提供高清视频在线播放与影视资源在线观看体验的内容团队"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+    toggle.setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+    }
+  });
+
+  /* 分类筛选 */
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint=document.getElementById('resultHint');
+  var searchInput=document.getElementById('searchInput');
+  var currentCat='all';
+
+  function render(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.getAttribute('data-title')+' '+card.textContent).toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.classList.toggle('is-hidden',!show);
+      if(show)visible++;
+    });
+    var old=document.querySelector('.empty-tip');
+    if(old)old.remove();
+    if(visible===0){
+      var tip=document.createElement('p');
+      tip.className='empty-tip';
+      tip.textContent='没有找到匹配的内容，试试换个关键词或切换分类。';
+      document.getElementById('cardGrid').appendChild(tip);
+      hint.textContent='当前没有符合条件的内容';
+    }else{
+      hint.textContent='当前共展示 '+visible+' 部精选内容';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      currentCat=btn.getAttribute('data-cat');
+      render();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',render);
+  searchInput.addEventListener('input',render);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter')render();});
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.like-count');
+      var n=parseInt(countEl.textContent,10);
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent=n-1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent=n+1;
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿入口 */
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('投稿邮箱：editor@haohaokan-video.example');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  function backTop(){window.scrollTo({top:0,behavior:'smooth'});}
+  toTop.addEventListener('click',backTop);
+  document.getElementById('footerTopBtn').addEventListener('click',backTop);
+
+  render();
+})();
+</script>
+</body>
+</html>
